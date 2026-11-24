@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "numero": 24,
-  "pubblicato": "2026-11-20T10:00:10Z",
+  "numero": 25,
+  "pubblicato": "2026-11-24T08:17:55Z",
   "componenti": [
     {
       "id": "prova",
@@ -19,13 +19,13 @@
     {
       "id": "nucleo",
       "tipo": "nucleo",
-      "versione": "0.1.14",
+      "versione": "0.1.15",
       "descrizione": "Utilio",
       "file": {
         "windows-x86_64": {
-          "url": "componenti/nucleo/0.1.14/windows-x86_64/Utilio_0.1.14_x64-setup.exe",
-          "sha256": "4848d7f8f9c84c0e150a4971d33ec97369723b709eef6ec4d4b1ef59d8d4e7a7",
-          "byte": 7631594
+          "url": "componenti/nucleo/0.1.15/windows-x86_64/Utilio_0.1.15_x64-setup.exe",
+          "sha256": "d782342386ef16cac618ec348c4c47b258b4769cf86696e79773f7f04d9c43fe",
+          "byte": 7638928
         }
       }
     }
@@ -116,5 +116,5 @@
   ],
   "contatto_licenze": "support@iteraxi.com",
   "segnalazioni": "https://script.google.com/macros/s/AKfycbwqOAcFvw668X1J0B8LuEstzvCU9tzQBMgFKu-0NCXPbvWnIKHV6_uQnYs6T1TVg0_BMQ/exec",
-  "prezzi_cifrati": "VVRQMZnRXDDf/3m28AV4dGoqbK94PoFk0tVsUiJFuol4Moa0muSRoXkgwWoqVjkROQuiXWXqJf8Xm5xpGPfd0dVsoA5MIy7MNQNg4vSam0tXXigNf1k9ySIbPeUek2ueeBAnX/8ZNffxZ9Un50Gk0HvBYL6fq06CvhP3cia0k89WPLH9rbLrapuCkI48cwvnxtSpNyyyk3/AFydIDSb+wrLxMYGBrUOPPMQ8HDHKnWp2Wl9vk3VKKyD5uc1xp5MdE5OydvhVyF1n4NpJm1k5IdzPHlkKfdyoZAl1RNUw6PB9jkwJUkUPL2q5s2t+lMJir4xUbxlKTmE0sth6SSLrWuco44hlwtHuO3R5DKoQpqYj4044fxMhC5l22HG9PaXxR4q3dQNWshs="
+  "prezzi_cifrati": "VVRQMboCAhDqmDIWRLZdvcBZn8kpA/gBuvElw81R/Xtx3KRFYTvPQhmiHRfbJmD1HQJLgbn63AjSWfBOlDnWIC5IFGgA8hiR9xYYYvlC8b+3Gi/Zr8aEXxlJpHmdyajrhEoydGnujZJq6+mCIwRVjh9YaIun56SRHBOHU/liX1DuM7xtJt4DUGyjxvAoCV4XK2ZNDgKGp5c3faQBtXmEpx/lYOKZli7FfXOdLCna1TtDpGowTYgLyFMXxB3aovsS0Uz7UrQZI8CZQX4zQwUI8E3m9aV5WD4VPchXVAf0rHR8ZspGw8xjJpVHBcdLF7Wsma/wlf5ffkHuY5mkjkOoaXG7xcdarJDAhZACQ03N90RNX8LojWI778c+uv0BZulKkUGNMku4GSA="
 }
