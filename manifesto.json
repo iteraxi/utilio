@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "numero": 25,
-  "pubblicato": "2026-11-24T08:17:55Z",
+  "numero": 27,
+  "pubblicato": "2026-12-02T18:21:48Z",
   "componenti": [
     {
       "id": "prova",
@@ -26,6 +26,20 @@
           "url": "componenti/nucleo/0.1.15/windows-x86_64/Utilio_0.1.15_x64-setup.exe",
           "sha256": "d782342386ef16cac618ec348c4c47b258b4769cf86696e79773f7f04d9c43fe",
           "byte": 7638928
+        }
+      }
+    },
+    {
+      "id": "cassaforte",
+      "tipo": "modulo",
+      "versione": "0.1.0",
+      "descrizione": "Mask",
+      "file": {
+        "linux-x86_64": {
+          "url": "componenti/cassaforte/0.1.0/linux-x86_64/utilio-modulo-cassaforte",
+          "sha256": "ef7435b1c0145cdd4a6b8bed880947dd6cf2d822e772f29b6740892978cab4ae",
+          "byte": 500044,
+          "cifrato": true
         }
       }
     }
@@ -102,9 +116,9 @@
       "nascosto": true
     },
     {
-      "id": "anonimizza",
-      "nome": "Dati nascosti",
-      "descrizione": "Per le ali con dati di clienti o personali: nomi, indirizzi, codici fiscali e gli altri dati personali vengono sostituiti sul tuo PC da segnaposti prima di arrivare a Claude, e rimessi al loro posto in quello che leggi. I tuoi file restano come sono. Serve un PC con almeno 16 GB di memoria. Si aggiunge a qualunque livello. Prezzo provvisorio, non ancora quello reale.",
+      "id": "cassaforte",
+      "nome": "Mask",
+      "descrizione": "Per le ali con dati di clienti o personali: nomi, indirizzi, codici fiscali e gli altri dati personali vengono sostituiti sul tuo PC da segnaposti prima di arrivare a Claude, e rimessi al loro posto in quello che leggi. I tuoi file restano come sono. Serve un PC con almeno 8 GB di memoria, meglio 16. Si aggiunge a qualunque livello. Prezzo provvisorio, non ancora quello reale.",
       "a_pagamento": true,
       "durate_mesi": [
         1,
@@ -116,5 +130,5 @@
   ],
   "contatto_licenze": "support@iteraxi.com",
   "segnalazioni": "https://script.google.com/macros/s/AKfycbwqOAcFvw668X1J0B8LuEstzvCU9tzQBMgFKu-0NCXPbvWnIKHV6_uQnYs6T1TVg0_BMQ/exec",
-  "prezzi_cifrati": "VVRQMboCAhDqmDIWRLZdvcBZn8kpA/gBuvElw81R/Xtx3KRFYTvPQhmiHRfbJmD1HQJLgbn63AjSWfBOlDnWIC5IFGgA8hiR9xYYYvlC8b+3Gi/Zr8aEXxlJpHmdyajrhEoydGnujZJq6+mCIwRVjh9YaIun56SRHBOHU/liX1DuM7xtJt4DUGyjxvAoCV4XK2ZNDgKGp5c3faQBtXmEpx/lYOKZli7FfXOdLCna1TtDpGowTYgLyFMXxB3aovsS0Uz7UrQZI8CZQX4zQwUI8E3m9aV5WD4VPchXVAf0rHR8ZspGw8xjJpVHBcdLF7Wsma/wlf5ffkHuY5mkjkOoaXG7xcdarJDAhZACQ03N90RNX8LojWI778c+uv0BZulKkUGNMku4GSA="
+  "prezzi_cifrati": "VVRQMSJYorpIrWrBhXJaQXAPZLe8wN+FZAEBugXwvgSRnpbJSwfV329o6XyTZ0VVwUrHmQO/thjyjgZCZbMl/qHwu/rkHNGyrjkk2JbkK50BgqJv3m3/Z/jtiRLz/iOl/h5QU6mxeTsg8/3e8LzFZ8Z4GxR7i9Q3057/xGbJAMP924d02FxM8o98+0O02YR+aznRe8vz7ZV8leOv+DLfLoSZQCU3IxY0FyKTmkB6tangnq4cWs2thxrQzKCpVLOXqH71LlwnGzKl2IoNmw03VYE6QF1QO2YE9yBPgwUfvt1gJkXK4x4bGkhfjtII0Q62wWrfP+/opMiLdKJ/odcbfFduYHSDmRr+6mRN+hri+H7hfIw5u05Tb07/HVvJ+T7FDcZg5Weuuqc="
 }
